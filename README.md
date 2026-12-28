@@ -1,46 +1,37 @@
-# CLI Countdown Timer
+# Countdown timer
 
-A simple **Command Line Interface (CLI) Countdown Timer** built with TypeScript.  
-This project allows users to set a custom countdown duration and displays the remaining time directly in the terminal until the timer finishes.
+Run a short countdown directly in a terminal.
 
----
+[![CI](https://github.com/Sohail-AI-Architect/cli_countdown_timer/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohail-AI-Architect/cli_countdown_timer/actions/workflows/ci.yml) ![TypeScript](https://img.shields.io/badge/TypeScript-155e75?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-374151?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-166534)
 
-## Features
-- Set countdown duration in seconds or minutes.
-- Live countdown display in the terminal.
-- Built using **TypeScript** and **Node.js**.
-- Lightweight and beginner-friendly project.
+[Check runs](https://github.com/Sohail-AI-Architect/cli_countdown_timer/actions) · [Report an issue](https://github.com/Sohail-AI-Architect/cli_countdown_timer/issues)
 
----
+## How it works
 
-## Installation
+The CLI takes a duration and updates the remaining time on each interval.
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/cli_countdown_timer.git
+## Run locally
 
-Navigate to the project folder:
+Use Node.js 24 and npm.
 
+~~~sh
+git clone https://github.com/Sohail-AI-Architect/cli_countdown_timer.git
 cd cli_countdown_timer
+npm ci --ignore-scripts
+node index.js
+~~~
 
+Try a whole number between 1 and 60 seconds.
 
-Install dependencies:
+No environment keys are required for this example.
 
-npm install
+## Verify changes
 
-Usage
+~~~sh
+npm ci --ignore-scripts
+node --check index.js
+~~~
 
-Run the project using:
+## Attribution
 
-npx ts-node index.ts
-
-
-You will be prompted to enter the countdown duration. The timer will then start and display the remaining time until it reaches 00:00.
-
-Dependencies
-
-Inquirer
- – For interactive CLI prompts.
-
-date-fns
- – For time calculations.
+The package credits Syeda Shanzay as the author.
